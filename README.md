@@ -21,7 +21,7 @@ A Telegram bot that generates high-quality English Twitter threads from any Web3
 
 ```bash
 git clone <your-repo>
-cd web3-thread-bot
+cd Bot-thread
 pip install -r requirements.txt
 ```
 
